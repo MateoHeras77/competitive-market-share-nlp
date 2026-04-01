@@ -1,0 +1,37 @@
+[project]
+name = "competitive-market-share-nlp"
+version = "0.1.0"
+description = "Airline competitive positioning analysis on YYZ routes using NLP topic modeling (LDA & BERTopic) on simulated passenger reviews"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "scikit-learn>=1.3",
+    "gensim>=4.3",
+    "bertopic>=0.16",
+    "sentence-transformers>=2.2",
+    "hdbscan>=0.8",
+    "umap-learn>=0.5",
+    "spacy>=3.7",
+    "nltk>=3.8",
+    "plotly>=5.18",
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+    "shap>=0.44",
+    "wordcloud>=1.9",
+    "jupyter>=1.0",
+    "nbformat>=5.9",
+    "ipykernel>=6.27",
+    "kaleido>=0.2",
+    "faker>=22.0",
+    "textblob>=0.18",
+    "pyLDAvis>=3.4",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
